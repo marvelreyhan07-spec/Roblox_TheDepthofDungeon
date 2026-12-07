@@ -1,0 +1,11 @@
+# OpenCode / agent config (machine-specific)
+opencode.json
+.export_written.json
+
+# Roblox Studio lock files
+*.rbxl.lock
+*.rbxlx.lock
+
+# OS
+Thumbs.db
+.DS_Store
